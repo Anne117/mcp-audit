@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "local-files": {
+      "command": "python3",
+      "args": ["-m", "local_files_server"],
+      "env": {}
+    }
+  }
+}

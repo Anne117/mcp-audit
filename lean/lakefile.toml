@@ -1,0 +1,9 @@
+name = "mcpaudit"
+version = "0.1.0"
+defaultTargets = ["AuditData"]
+
+[[lean_lib]]
+name = "AuditInvariants"
+
+[[lean_lib]]
+name = "AuditData"
